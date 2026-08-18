@@ -6,6 +6,8 @@ Sitio web para **Alojamiento Sol Termal**, un emprendimiento familiar de alojami
 
 Estado actual: **prototipo v1** (maqueta estática HTML/CSS) publicado como validación con el cliente. Aún NO es el sitio final.
 
+Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen_contexto_1ra_charla.md`.
+
 ## Datos clave del negocio
 
 - **Nombre:** Alojamiento Sol Termal

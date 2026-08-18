@@ -62,7 +62,7 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 
 ## Workflow git
 
-- Repo: `https://github.com/amschajari/alojamiento-sol-termal.git` (rama `master`).
-- Publicado en GitHub Pages: `https://amschajari.github.io/alojamiento-sol-termal/`
-- El prototipo fue creado desde la cuenta `maptiva` (colaboradora); las próximas operaciones deben autenticarse como **`amschajari`** (dueño). No asumir que la identidad git local coincide con el dueño del repo.
+- Repo: `https://github.com/maptiva/alojamiento-sol-termal.git` (rama `master`). Transferido desde `amschajari` — no usar la URL vieja (solo redirige).
+- Publicado en GitHub Pages: `https://maptiva.github.io/alojamiento-sol-termal/`
+- La cuenta local de trabajo es `maptiva` (dueña del repo) — las operaciones git se autentican con sus credenciales.
 - Para iteraciones: modificar `index.html`, `git add -A`, commit con mensaje descriptivo, push a `master`. Pages se actualiza solo.

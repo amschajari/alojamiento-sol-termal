@@ -62,6 +62,32 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 - Los textos son en español (variante rioplatense: "confort", "departamento", "consultá").
 - WhatsApp links usan formato `https://wa.me/5493456593693?text=...` (pre-llenado por tipo de departamento).
 
+## Estrategia de medición y SEO
+
+**Filosofía:** el criterio es la conversión, no la velocidad ni el performance técnico. Se mide para demostrar resultado y optimizar marketing.
+
+**3 KPI definidos (no más):**
+1. **Tasa de conversión a WhatsApp** — `(clics en botón WA / visitas) × 100`. Mide si la web convence; el embudo termina en un click a `wa.me`. Se mide con GA4 (evento de click en botones).
+2. **Costo por consulta efectiva (CAC)** — `inversión en ads / consultas recibidas`. Importa con la economía argentina: cuánto se pagó por cada consulta real. Requiere seguimiento con UTM en ads de FB/IG.
+3. **Tasa de cierre** — `reservas / consultas × 100`. La reserva se cierra en WhatsApp (no en la web): se mide con registro manual del dueño. Mide calidad del lead y retorno real.
+
+**SEO browser + IA:**
+- Browser: schema.org `LodgingBusiness`, Google Business Profile (más importante que GSC para negocio local), búsquedas objetivo "alojamiento en Termas de Chajarí" / "dónde dormir cerca de las termas".
+- IA: contenido semántico que las IAs puedan citar (descripciones claras, FAQ, datos estructurados).
+- Se implementa en la web final, NO en el prototipo.
+
+**noindex:** el prototipo lleva `<meta name="robots" content="noindex, nofollow">` (ya aplicado). No debe posicionar mientras no exista la web oficial, para no competir con ella.
+
+**Regla:** en la etapa de prototipo NO se optimiza para indexación ni se miden KPI reales. El prototipo es solo validación visual con el cliente. La medición (GA4 + UTM) se configura al aprobar la web final.
+
+## Próximos pasos
+
+- [ ] Reunión de presentación con el cliente (30-40 min, compartiendo pantalla o link de Pages).
+- [ ] Confirmar distancias de Ubicación, textos definitivos y cualquier dato pendiente.
+- [ ] Al aprobar: definir stack final (estático probablemente suficiente; evaluar React/Vite solo si hay reservas/forms/multilenguaje).
+- [ ] Configurar esquema de medición: eventos GA4 en botones de WhatsApp + estructura UTM para ads de FB/IG.
+- [ ] SEO final: schema `LodgingBusiness`, Google Business Profile, contenido semántico para IAs.
+
 ## Workflow git
 
 - Repo: `https://github.com/maptiva/alojamiento-sol-termal.git` (rama `master`). Transferido desde `amschajari` — no usar la URL vieja (solo redirige).

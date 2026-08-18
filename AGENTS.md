@@ -27,6 +27,60 @@ Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen
 4. **Stack final NO definido** — se decide después de la reunión de aprobación con el cliente, según necesidades reales (reservas, formularios, multilenguaje URU/BR). No proponer React/Vite sin motivo: un sitio estático probablemente alcance.
 5. **SEO es crítico** — su mayor preocupación es captar clientes nuevos. Búsquedas objetivo: "alojamiento en Termas de Chajarí", "dónde dormir cerca de las termas". Complementar con Google Business Profile.
 
+## Acuerdos comerciales
+
+### Estado actual
+- [ ] Propuesta formal enviada al cliente
+- [ ] Presupuesto acordado
+- [ ] Seña/anticipo cobrado
+- [ ] Proyecto en curso
+- [ ] Entregado
+
+### Estructura del presupuesto
+- **Propuesta base (obligatoria):**
+  - Diseño y desarrollo de sitio web responsive (basado en prototipo v1)
+  - Optimización para celulares (mobile first)
+  - SEO básico (schema.org LodgingBusiness + alta/optimización Google Business Profile)
+  - Integración con WhatsApp (links pre-llenados por tipo de departamento)
+  - Integración con redes sociales existentes (Facebook, Instagram)
+  - Configuración de medición (GA4 + eventos de click en WhatsApp)
+  - Capacitación básica de uso
+  - X rondas de revisión incluidas sobre la v1
+
+- **Servicios adicionales recomendados (opcionales):**
+  - Producción fotográfica profesional de interiores y exteriores: $X
+  - Rediseño de logo profesional: $X
+  - Traducción al portugués (para turistas de Brasil): $X
+  - Sistema de reservas online (si más adelante lo necesitan): $X
+
+### Forma de pago
+- 50% al inicio (tras firma del acuerdo)
+- 50% contra entrega final (antes de quitar noindex y publicar)
+
+### Qué NO incluye (importante para evitar scope creep)
+- Hosting y dominio (se especifica si los paga el cliente o se incluyen en mantenimiento)
+- Producción de contenido (textos, fotos, videos) salvo que se contrate como adicional
+- Gestión de redes sociales
+- Publicidad paga (Meta Ads, Google Ads) — solo se configuran UTMs para medirla
+- Cambios posteriores al lanzamiento fuera del mantenimiento
+
+### Mantenimiento post-lanzamiento
+- **Modalidad:** abono mensual fijo
+- **Incluye:**
+  - Hosting y dominio (si aplica)
+  - Hasta X cambios menores por mes (textos, fotos, teléfonos)
+  - Soporte ante problemas técnicos
+  - Plazo de respuesta: 48-72hs hábiles
+- **NO incluye (se presupuesta aparte):**
+  - Nuevas secciones o funcionalidades
+  - Rediseños estructurales
+  - Integraciones nuevas (ej: sistema de reservas, pagos online)
+  - Producción de contenido adicional
+
+### Política de cambios
+- **Cambio menor:** modificación de texto, reemplazo de foto, actualización de dato de contacto. Incluido en mantenimiento.
+- **Cambio grande:** agregar sección, modificar estructura, nueva funcionalidad. Se presupuesta aparte.
+
 ## Estructura del código (prototipo v1)
 
 - `index.html` — sitio completo en un solo archivo (HTML + CSS inline), responsive.
@@ -47,13 +101,34 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 - Facebook: `https://www.facebook.com/profile.php?id=61575244192260`
 - Instagram: `https://www.instagram.com/sol.termal/`
 
-## Pendientes / a confirmar con el cliente
+## Pendientes
 
-- [ ] **Distancias de Ubicación** (200 m termas / 300 m restaurantes / 400 m supermercados / 1 km centro de salud) — inventadas, hay que confirmar las reales.
-- [ ] **Frase "Desde 2021"** — ya eliminada (era inventada), no reintroducir datos falsos.
-- [ ] Confirmar textos definitivos de cada sección (copy).
-- [ ] Definir stack final + alcance (reservas, formularios, etc.) tras la reunión.
-- [ ] Mejorar fotos y logo con el tiempo (el cliente reconoce que son mejorables).
+### Bloqueantes del cliente (sin esto no se puede lanzar)
+- [ ] Confirmar distancias REALES de ubicación (actualmente inventadas en el prototipo)
+- [ ] Proveer textos definitivos de cada sección (copy final aprobado)
+- [ ] Definir si se contrata producción fotográfica o se usan fotos actuales
+- [ ] Definir si se rediseña el logo o se mantiene el actual
+- [ ] Proveer logo en alta calidad (formato vectorial o PNG transparente)
+- [ ] Dar acceso/permisos para optimizar Google Business Profile
+- [ ] Confirmar número de WhatsApp definitivo (el actual es correcto?)
+- [ ] Confirmar si se activa o no la versión en portugués
+
+### Pendientes técnicos (míos)
+- [ ] Definir stack final tras reunión con cliente
+- [ ] Configurar eventos GA4 en botones de WhatsApp (al aprobar la web)
+- [ ] Armar estructura UTM para ads de FB/IG
+- [ ] Implementar schema.org LodgingBusiness en la web final
+- [ ] Optimizar Google Business Profile
+- [ ] Configurar Google Search Console y enviar sitemap al quitar noindex
+- [ ] Quitar meta noindex solo tras aprobar y cobrar
+- [ ] Testear en celulares reales (iOS + Android)
+- [ ] Testear todos los links de WhatsApp con mensajes pre-llenados
+
+### Estado de fotos y logo
+Pendiente de definir en reunión de propuesta. Opciones:
+- (a) se mantienen los actuales en v1 y mejora futura se presupuesta aparte
+- (b) se incluye producción fotográfica y/o rediseño de logo como adicional al presupuesto base
+- (c) cliente provee material profesional por su cuenta antes del lanzamiento
 
 ## Reglas del proyecto
 
@@ -80,13 +155,59 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 
 **Regla:** en la etapa de prototipo NO se optimiza para indexación ni se miden KPI reales. El prototipo es solo validación visual con el cliente. La medición (GA4 + UTM) se configura al aprobar la web final.
 
+**Reglas sobre el noindex:** se quita SOLO después de cumplir TODAS estas condiciones:
+1. Cliente aprueba formalmente la web final (email o mensaje confirmado)
+2. Se cobró el pago final (o hay acuerdo escrito de cobro inmediato)
+3. Google Business Profile está actualizado y coherente con la web
+4. Todos los datos están verificados (distancias, teléfono, WhatsApp)
+
+Al quitarlo, el mismo día se debe:
+- Enviar sitemap a Google Search Console
+- Avisar al cliente que la web es pública
+- Monitorear indexación durante la primera semana
+
+Motivo: si se quita el noindex antes de aprobar/pagar, la web queda indexada y pública sin que el cliente haya cumplido su parte, perdiendo poder de negociación ante cualquier conflicto.
+
 ## Próximos pasos
 
 - [ ] Reunión de presentación con el cliente (30-40 min, compartiendo pantalla o link de Pages).
 - [ ] Confirmar distancias de Ubicación, textos definitivos y cualquier dato pendiente.
+- [ ] Armar y enviar propuesta formal por escrito (alcance + presupuesto + mantenimiento) después de la reunión de aprobación.
 - [ ] Al aprobar: definir stack final (estático probablemente suficiente; evaluar React/Vite solo si hay reservas/forms/multilenguaje).
 - [ ] Configurar esquema de medición: eventos GA4 en botones de WhatsApp + estructura UTM para ads de FB/IG.
 - [ ] SEO final: schema `LodgingBusiness`, Google Business Profile, contenido semántico para IAs.
+
+## Checklist de lanzamiento (antes de quitar noindex)
+
+### Contenido
+- [ ] Fotos definitivas cargadas y optimizadas
+- [ ] Textos finales aprobados por cliente
+- [ ] Distancias reales confirmadas por cliente
+- [ ] Logo definitivo en alta calidad
+- [ ] Todos los links de WhatsApp probados (con mensajes pre-llenados)
+- [ ] Teléfono, email y dirección verificados
+- [ ] Links a redes sociales probados
+
+### Técnicos
+- [ ] GA4 configurado con eventos de click en botones WhatsApp
+- [ ] Google Business Profile optimizado y linkeado
+- [ ] Schema.org LodgingBusiness aplicado en la web final
+- [ ] Test en celulares reales (iOS + Android)
+- [ ] Test en distintos navegadores (Chrome, Safari, Firefox)
+- [ ] Velocidad de carga verificada (PageSpeed Insights > 80 mobile)
+- [ ] Meta tags OG (Open Graph) configurados para compartir en redes
+
+### Comercial
+- [ ] Cliente firma/email acepta propuesta final
+- [ ] Se cobró el 50% inicial
+- [ ] Se cobró el 50% final (o está acordado el cobro inmediato)
+- [ ] Mantenimiento post-lanzamiento acordado (alcance y abono)
+
+### Post-lanzamiento (mismo día)
+- [ ] Quitar meta noindex
+- [ ] Enviar sitemap a Google Search Console
+- [ ] Avisar al cliente que la web ya es pública
+- [ ] Compartir link en sus redes sociales
 
 ## Workflow git
 
@@ -94,3 +215,15 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 - Publicado en GitHub Pages: `https://maptiva.github.io/alojamiento-sol-termal/`
 - La cuenta local de trabajo es `maptiva` (dueña del repo) — las operaciones git se autentican con sus credenciales.
 - Para iteraciones: modificar `index.html`, `git add -A`, commit con mensaje descriptivo, push a `master`. Pages se actualiza solo.
+
+## Bitácora de decisiones
+
+| Fecha | Decisión | Motivo |
+|-------|----------|--------|
+| 2026-08-18 | Prototipo en HTML/CSS estático en GitHub Pages | Validación rápida con cliente, sin costo de hosting |
+| 2026-08-18 | No mostrar precios públicos | Decisión explícita del cliente en cuestionario |
+| 2026-08-18 | WhatsApp como canal principal de conversión | Decisión del cliente + coherente con negocio chico |
+| 2026-08-18 | Aplicar noindex al prototipo | No competir con futura web oficial en Google (consejo de referente) |
+| 2026-08-18 | 3 KPI definidos: conversión WA, CAC, tasa de cierre | Enfoque en conversión, no en performance técnica (consejo de referente) |
+| 2026-08-18 | Repo transferido a maptiva | Unificar proyectos de trabajo en cuenta de agencia |
+| 2026-08-19 | Documentar acuerdos comerciales, bitácora, checklist de lanzamiento y reglas de noindex | Devolución de Qwen sobre AGENTS.md (proteger al freelancer) |

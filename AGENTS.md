@@ -128,13 +128,12 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 ## Pendientes
 
 ### Bloqueantes del cliente (sin esto no se puede lanzar)
-- [ ] Confirmar distancias REALES de ubicación (actualmente inventadas en el prototipo)
+- [ ] Confirmar distancias REALES de ubicación
 - [ ] Proveer textos definitivos de cada sección (copy final aprobado)
-- [ ] Definir si se contrata producción fotográfica o se usan fotos actuales
-- [ ] Definir si se rediseña el logo o se mantiene el actual
-- [ ] Proveer logo en alta calidad (formato vectorial o PNG transparente)
+- [ ] Coordinar fecha para sesión fotográfica (producción propia)
+- [ ] Aprobar rediseño de logo (o proveer logo profesional externo)
 - [ ] Dar acceso/permisos para optimizar Google Business Profile
-- [ ] Confirmar número de WhatsApp definitivo (el actual es correcto?)
+- [ ] Confirmar número de WhatsApp definitivo
 - [ ] Confirmar si se activa o no la versión en portugués
 
 ### Pendientes técnicos (míos)
@@ -148,11 +147,18 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 - [ ] Testear en celulares reales (iOS + Android)
 - [ ] Testear todos los links de WhatsApp con mensajes pre-llenados
 
-### Estado de fotos y logo
-Pendiente de definir en reunión de propuesta. Opciones:
-- (a) se mantienen los actuales en v1 y mejora futura se presupuesta aparte
-- (b) se incluye producción fotográfica y/o rediseño de logo como adicional al presupuesto base
-- (c) cliente provee material profesional por su cuenta antes del lanzamiento
+### Producción fotográfica y logo
+**Fotos:** Producción propia (no tercerizada). Se realizan con equipo de cámara/celular con lente gran angular, iluminación natural y edición posterior (incluyendo herramientas de IA para optimización). 
+- Tiempo estimado: 3-4 horas en locación + 2-3 horas de edición
+- Resultado: calidad semi-profesional, suficiente para web y redes sociales
+- **Modelo acordado:** [definir en reunión — incluido en base / adicional de $X]
+
+**Logo:** Rediseño propio o mejora del logo actual (según complejidad).
+- Si es simple (ajuste de tipografía, colores, limpieza): incluido en base
+- Si requiere rediseño completo: adicional de $X
+- **Modelo acordado:** [definir en reunión]
+
+**Alternativa:** Si el cliente prefiere contratar un fotógrafo/diseñador externo, se descuenta del presupuesto y ellos proveen el material en calidad profesional antes del lanzamiento.
 
 ## Reglas del proyecto
 
@@ -251,3 +257,30 @@ Motivo: si se quita el noindex antes de aprobar/pagar, la web queda indexada y p
 | 2026-08-18 | 3 KPI definidos: conversión WA, CAC, tasa de cierre | Enfoque en conversión, no en performance técnica (consejo de referente) |
 | 2026-08-18 | Repo transferido a maptiva | Unificar proyectos de trabajo en cuenta de agencia |
 | 2026-08-19 | Documentar acuerdos comerciales, bitácora, checklist de lanzamiento y reglas de noindex | Devolución de Qwen sobre AGENTS.md (proteger al freelancer) |
+
+## Checklist de la reunión (hoy 15hs)
+
+**Antes de la reunión:**
+- [ ] Tener el prototipo abierto y listo para compartir pantalla
+- [ ] Tener a mano las respuestas del cuestionario (ya las tenés)
+- [ ] Tener papel y birome para tomar notas
+- [ ] Mentalidad: asesor, no vendedor
+
+**Durante la reunión:**
+- [ ] Mostrar la maqueta como "visión", no producto terminado
+- [ ] Definir alcance: qué secciones incluye, qué no
+- [ ] Definir fotos: producción propia (¿incluido en base o adicional?)
+- [ ] Definir logo: rediseño propio (¿incluido o adicional?)
+- [ ] Definir mantenimiento: abono mensual, qué incluye
+- [ ] NO hablar de números específicos
+- [ ] Tomar notas de TODO lo que dicen
+
+**Al cerrar la reunión:**
+- [ ] Resumir acuerdos verbales
+- [ ] Confirmar próximo paso: "les armo la propuesta formal por escrito"
+- [ ] No presionar por respuesta inmediata
+
+**Después de la reunión:**
+- [ ] Pasar notas a limpio
+- [ ] Armar propuesta formal con números
+- [ ] Enviar por WhatsApp/mail

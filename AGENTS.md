@@ -53,6 +53,30 @@ Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen
   - Traducción al portugués (para turistas de Brasil): $X
   - Sistema de reservas online (si más adelante lo necesitan): $X
 
+### Referencia de mercado (Argentina 2026) y estrategia de pricing
+Rangos de mercado actuales para un sitio institucional chico (3-4 secciones, estático):
+- Landing page simple (freelance junior): $150.000 – $250.000 ARS
+- Landing page (freelance experimentado): $250.000 – $400.000 ARS
+- Sitio institucional básico (hasta 5 páginas): $300.000 – $800.000 ARS (USD 250 – 1.500)
+- Diseño web para hoteles/turismo con motor de reservas: desde USD 600
+
+Para Sol Termal (institucional estático + SEO local + GA4 + WhatsApp): el encaje natural es el rango bajo-medio del institucional, con valor agregado por el copy estratégico y la medición.
+
+Servicios adicionales (opcionales):
+- Producción fotográfica profesional (1 jornada): $120.000 – $200.000 ARS
+- Rediseño de logo profesional: $80.000 – $150.000 ARS
+- Versión portugués (para turistas de Brasil): $150.000 – $250.000 ARS
+
+Mantenimiento mensual mercado: $30.000 – $50.000 ARS para sitios chicos.
+
+**Estrategia de pricing (price anchoring):**
+Presentar 2 o 3 opciones al cliente para que tienda a elegir la del medio:
+- **Opción A — Base:** solo desarrollo web ($X)
+- **Opción B — Recomendada:** desarrollo + producción fotográfica ($X + $Y)
+- **Opción C — Completa:** desarrollo + fotos + rediseño de logo ($X + $Y + $Z)
+
+Esto protege el margen y le da al cliente sensación de elección sin que pierda el foco del valor principal (la web).
+
 ### Forma de pago
 - 50% al inicio (tras firma del acuerdo)
 - 50% contra entrega final (antes de quitar noindex y publicar)

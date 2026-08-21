@@ -246,6 +246,57 @@ Motivo: si se quita el noindex antes de aprobar/pagar, la web queda indexada y p
 - La cuenta local de trabajo es `maptiva` (dueña del repo) — las operaciones git se autentican con sus credenciales.
 - Para iteraciones: modificar `index.html`, `git add -A`, commit con mensaje descriptivo, push a `master`. Pages se actualiza solo.
 
+## Plan para la web final
+
+Hoja de ruta para después de la aprobación. Se confirma con el cliente antes de tocar código (regla del proyecto).
+
+### Estructura de páginas
+A decidir tras aprobación. Dos caminos posibles:
+- **One-page largo:** una sola Home con todas las secciones ancladas (modelo actual del prototipo). Mejor para SEO local de un único destino y más fácil de mantener.
+- **Multi-página:** Inicio · Departamentos (con sub-página por tipo) · Ubicación y Entorno · Contacto · (opcional) FAQ. Mejor si crece el contenido (galerías temáticas separadas, blog, portugués).
+
+Recomendación base: **multi-página**, porque las 3 galerías temáticas (por depto / zona termal / sitios de interés) crecen naturalmente como páginas internas y mejoran SEO.
+
+### Bloques de galería temática
+Tres bloques pensados para responder búsquedas específicas y alimentar SEO local:
+1. **Por tipo de departamento** — dormitorio, cocina, baño, living, exterior por unidad. Responde a "cómo es el depto para 2/6".
+2. **Zona termal** — Parque Termal, piletas, entorno natural, espejos de agua. Refuerza el diferencial "a pasos de las termas".
+3. **Sitios de interés en Chajarí y alrededores** — la lista la arma el cliente (ver más abajo).
+
+### Estándares técnicos a aplicar
+- **Schema.org:** `LodgingBusiness` con `address` (Chajarí, Entre Ríos, AR), `geo`, `amenityFeature`, `image`, `telephone`, `url`. Revisar schema.org/LodgingBusiness.
+- **Open Graph + Twitter Cards:** para que al compartir el link en WhatsApp/FB/IG se vea con preview.
+- **Imágenes:** WebP/AVIF con fallback JPG, `alt` descriptivo por foto, `loading="lazy"` excepto el hero.
+- **Performance:** PageSpeed ≥ 80 mobile (ya en checklist de lanzamiento), Core Web Vitals razonables.
+- **Accesibilidad:** contraste WCAG AA, foco visible, `aria-label` en botones de íconos.
+- **Privacidad (Ley 25.326):** si se suma formulario o analytics con cookies, hace falta aviso de privacidad. Sin formulario público no aplica.
+
+### Sitios de interés — lista sugerida para validar con cliente
+El cliente confirma la lista final (sí/no) y aporta los que considere. Esta es propuesta base:
+- Parque Termal de Chajarí (el principal, obvio)
+- Reserva natural pegada a Termas
+- Espejo de agua dentro del Parque Termal (con puentes de madera, peces)
+- Santa Ana y sus playas
+- Complejo Termal de Federación (a ~50 km — muchos turistas combinan ambas termas)
+- Costanera de Chajarí, plaza principal
+- Concordia / Represa de Salto Grande (~100 km)
+- Carnaval del País (Gualeguaychú, ~300 km) — turismo regional grande
+- Paso de los Libres / Monte Caseros (Corrientes, cerca — útil para turistas de Brasil)
+- Circuito termal completo de Entre Ríos (Colón, Villa Elisa, San José)
+
+### Criterios para "cómo llegar" / distancias
+- **No inventar distancias** (regla del proyecto). Pedir al cliente las reales o, si las quiere, proponerle un criterio simple:
+  - Para sitios **dentro del Parque Termal**: distancia a pie o "a metros del alojamiento".
+  - Para sitios **en Chajarí**: km desde el alojamiento (una sola cifra).
+  - Para sitios **fuera de Chajarí**: km a la ciudad de referencia, sin ruta detallada.
+- Consultar también: ¿quieren incluir tiempo estimado en auto? ¿Link a Google Maps con la ruta pre-armada? (Link es seguro y barato: `https://www.google.com/maps/dir/?api=1&destination=...`).
+- Si el cliente prefiere no cargar con esto, se muestra solo el nombre + 1 línea descriptiva sin distancia.
+
+### Extras opcionales (cotizar aparte)
+- FAQ — alimenta SEO y permite que las IAs citen contenido estructurado.
+- Versión en portugués (BR) — cotizar como adicional.
+- Mini-guía descargable PDF "Qué hacer en Chajarí" — buen lead magnet para ads de FB/IG.
+
 ## Bitácora de decisiones
 
 | Fecha | Decisión | Motivo |

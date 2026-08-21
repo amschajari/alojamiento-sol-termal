@@ -4,7 +4,7 @@
 
 Sitio web para **Alojamiento Sol Termal**, un emprendimiento familiar de alojamiento turístico en Chajarí, Entre Ríos (Argentina), a pasos del Parque Termal. El negocio venía en caída y los dueños (un matrimonio) quieren reflotarlo con una web profesional que atraiga consultas y reservas directas.
 
-Estado actual: **prototipo v1** (maqueta estática HTML/CSS) publicado como validación con el cliente. Aún NO es el sitio final.
+Estado actual: reunión con el cliente realizada (viernes 22/08/2026). El cliente validó la dirección del prototipo y aceptó que la producción fotográfica la haga yo. Rango de precio conversado: $350.000 – $500.000 ARS. Próximo paso: enviar propuesta formal con presupuesto detallado apuntando a $500.000 con fotos incluidas. El prototipo sigue en GitHub Pages como referencia durante la negociación.
 
 Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen_contexto_1ra_charla.md`.
 
@@ -30,8 +30,9 @@ Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen
 ## Acuerdos comerciales
 
 ### Estado actual
+- [x] Reunión de presentación con el cliente (22/08/2026) — validaron prototipo, aceptaron fotos propias
 - [ ] Propuesta formal enviada al cliente
-- [ ] Presupuesto acordado
+- [ ] Presupuesto acordado (target: $500.000 con fotos incluidas)
 - [ ] Seña/anticipo cobrado
 - [ ] Proyecto en curso
 - [ ] Entregado
@@ -46,6 +47,19 @@ Contexto completo de origen (diagnóstico, formulario, insights): ver `docs/Qwen
   - Configuración de medición (GA4 + eventos de click en WhatsApp)
   - Capacitación básica de uso
   - X rondas de revisión incluidas sobre la v1
+
+**Rango conversado con el cliente:** $350.000 – $500.000 ARS.
+**Target de propuesta:** $500.000 con producción fotográfica incluida.
+**Desglose interno (no mostrar al cliente así):**
+- Desarrollo web completo: ~$400.000
+- Producción fotográfica (sesión + edición + 25-32 fotos): ~$120.000
+- Descuento por paquete: -$20.000
+- **Total presentado: $500.000**
+
+**Estrategia de presentación (price anchoring):**
+- Opción A — Base (sin fotos): $420.000 → ellos proveen fotos profesionales
+- Opción B — Recomendada ⭐ (con fotos): $500.000 → producción propia incluida
+- Opción C — Completa: $620.000 → fotos + rediseño de logo
 
 - **Servicios adicionales recomendados (opcionales):**
   - Producción fotográfica profesional de interiores y exteriores: $X
@@ -128,13 +142,15 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 ## Pendientes
 
 ### Bloqueantes del cliente (sin esto no se puede lanzar)
-- [ ] Confirmar distancias REALES de ubicación
+- [ ] Confirmar distancias REALES de ubicación (actualmente inventadas en el prototipo)
 - [ ] Proveer textos definitivos de cada sección (copy final aprobado)
-- [ ] Coordinar fecha para sesión fotográfica (producción propia)
-- [ ] Aprobar rediseño de logo (o proveer logo profesional externo)
+- [x] ~~Definir si se contrata producción fotográfica o se usan fotos actuales~~ → **RESUELTO: producción propia aceptada (22/08)**
+- [ ] Coordinar fecha para sesión fotográfica (luz amable: mañana o atardecer)
+- [ ] Definir si se rediseña el logo o se mantiene el actual (se define en propuesta)
 - [ ] Dar acceso/permisos para optimizar Google Business Profile
-- [ ] Confirmar número de WhatsApp definitivo
-- [ ] Confirmar si se activa o no la versión en portugués
+- [ ] Confirmar número de WhatsApp definitivo (el actual es correcto?)
+- [ ] Definir cómo resuelven el dominio .com.ar (NIC.ar con DNI o lo compro yo)
+- [ ] Confirmar si el portugués va como adicional ahora o segunda etapa
 
 ### Pendientes técnicos (míos)
 - [ ] Definir stack final tras reunión con cliente
@@ -148,17 +164,56 @@ Secciones de la Home: header sticky · hero fullscreen · bienvenida (4 features
 - [ ] Testear todos los links de WhatsApp con mensajes pre-llenados
 
 ### Producción fotográfica y logo
-**Fotos:** Producción propia (no tercerizada). Se realizan con equipo de cámara/celular con lente gran angular, iluminación natural y edición posterior (incluyendo herramientas de IA para optimización). 
+
+**Fotos:** Producción propia (no tercerizada). **ACEPTADO por el cliente en reunión del 22/08.**
+- Equipo: celular con lente gran angular + iluminación natural + edición con IA
+- Sesión: 1-2 jornadas (luz amable: mañana temprano o atardecer)
+- Cobertura: departamentos, generales del alojamiento, entorno y termas
 - Tiempo estimado: 3-4 horas en locación + 2-3 horas de edición
-- Resultado: calidad semi-profesional, suficiente para web y redes sociales
-- **Modelo acordado:** [definir en reunión — incluido en base / adicional de $X]
+- **Cantidad de fotos entregadas (editadas y seleccionadas): ~25-32**
+  - Depto 2 pax: 6-8 fotos
+  - Deptos 6 pax (x2): 10-12 fotos (son similares, se comparten ángulos)
+  - Generales/exteriores: 5-6 fotos
+  - Entorno y termas: 4-6 fotos
+- Se entregan fotos editadas, NO material crudo
+- Incluye 1 jornada de sesión (o 2 si el clima no acompaña la primera)
+- Fotos adicionales fuera de este alcance: se presupuestan aparte
+- **Modelo acordado:** INCLUIDO en el presupuesto base ($500.000 total con fotos)
 
-**Logo:** Rediseño propio o mejora del logo actual (según complejidad).
-- Si es simple (ajuste de tipografía, colores, limpieza): incluido en base
-- Si requiere rediseño completo: adicional de $X
-- **Modelo acordado:** [definir en reunión]
+**Logo:** Rediseño/mejora propia del logo actual.
+- Si es ajuste simple (tipografía, colores, limpieza): incluido en base
+- Si requiere rediseño completo: se define en propuesta formal
+- **Modelo acordado:** a definir en propuesta formal
 
-**Alternativa:** Si el cliente prefiere contratar un fotógrafo/diseñador externo, se descuenta del presupuesto y ellos proveen el material en calidad profesional antes del lanzamiento.
+### Decisiones post-reunión (22/08/2026)
+
+**Resultado de la reunión:**
+- El cliente validó la dirección del prototipo
+- Aceptó que la producción fotográfica la haga yo (no tercerizar)
+- Rango de precio conversado: $350.000 – $500.000 ARS
+- Target de propuesta: $500.000 con fotos incluidas
+- Forma de pago confirmada: 50% inicio / 50% entrega
+
+**Dominio .com.ar:**
+- El cliente preguntó si puede comprar en NIC.ar sin tener monotributo activo (ninguno de los dos lo tiene actualmente, lo están evaluando)
+- Respuesta: SÍ se puede. NIC.ar solo requiere validación de identidad con DNI, no exige actividad fiscal vigente
+- Alternativa si se les complica: lo compro yo a mi nombre y queda incluido en mantenimiento
+- Pendiente: confirmar cómo lo resuelven
+
+**Portugués:**
+- Se charló en la reunión. Recomendación: v1 en español, portugués como segunda etapa o adicional
+- Pendiente: definir si lo quieren ahora como adicional o lo dejan para después
+
+**Galería de fotos:**
+- Decisión: Grid simple con Lightbox (GLightbox, ~5KB, sin dependencias)
+- NO carrusel pesado (Swiper) — se prioriza liviandad para mobile
+- Estructura: hero con 1 foto + sección "Conocé el espacio" con grid de 8-12 fotos + thumbnails en tarjetas de departamentos que abren lightbox
+
+**Plazos estimados:**
+- Semana 1: Sesión fotográfica + edición + confirmación de textos y distancias con cliente
+- Semana 2: Desarrollo completo con fotos reales + SEO + GA4 + WhatsApp. Primera revisión.
+- Semana 3: Ajustes finales + segunda revisión (si aplica) + lanzamiento
+- **Total: 3 semanas desde arranque** (se pone "3 semanas" en propuesta para tener margen)
 
 ## Reglas del proyecto
 
@@ -200,12 +255,13 @@ Motivo: si se quita el noindex antes de aprobar/pagar, la web queda indexada y p
 
 ## Próximos pasos
 
-- [ ] Reunión de presentación con el cliente (30-40 min, compartiendo pantalla o link de Pages).
-- [ ] Confirmar distancias de Ubicación, textos definitivos y cualquier dato pendiente.
-- [ ] Armar y enviar propuesta formal por escrito (alcance + presupuesto + mantenimiento) después de la reunión de aprobación.
-- [ ] Al aprobar: definir stack final (estático probablemente suficiente; evaluar React/Vite solo si hay reservas/forms/multilenguaje).
-- [ ] Configurar esquema de medición: eventos GA4 en botones de WhatsApp + estructura UTM para ads de FB/IG.
-- [ ] SEO final: schema `LodgingBusiness`, Google Business Profile, contenido semántico para IAs.
+- [x] ~~Reunión de presentación con el cliente~~ → Realizada 22/08, exitosa
+- [ ] **URGENTE: Armar y enviar propuesta formal** (alcance + presupuesto $500.000 con fotos + mantenimiento + plazos 3 semanas)
+- [ ] Confirmar con cliente: dominio (NIC.ar con DNI o lo compro yo), logo (rediseño o mantenimiento), portugués (ahora o después)
+- [ ] Al aprobar propuesta y cobrar 50% inicial: coordinar fecha de sesión fotográfica
+- [ ] Al aprobar: definir stack final (estático probablemente suficiente)
+- [ ] Configurar esquema de medición: eventos GA4 en botones de WhatsApp + estructura UTM para ads de FB/IG
+- [ ] SEO final: schema `LodgingBusiness`, Google Business Profile, contenido semántico para IAs
 
 ## Checklist de lanzamiento (antes de quitar noindex)
 
@@ -308,30 +364,19 @@ El cliente confirma la lista final (sí/no) y aporta los que considere. Esta es 
 | 2026-08-18 | 3 KPI definidos: conversión WA, CAC, tasa de cierre | Enfoque en conversión, no en performance técnica (consejo de referente) |
 | 2026-08-18 | Repo transferido a maptiva | Unificar proyectos de trabajo en cuenta de agencia |
 | 2026-08-19 | Documentar acuerdos comerciales, bitácora, checklist de lanzamiento y reglas de noindex | Devolución de Qwen sobre AGENTS.md (proteger al freelancer) |
+| 2026-08-22 | Reunión con cliente: validaron prototipo, aceptaron fotos propias, rango $350-500k | Primera reunión de presentación. Cliente enganchado, próximo paso: propuesta formal |
+| 2026-08-22 | Galería: Grid + Lightbox (GLightbox) en vez de carrusel | Prioridad mobile-first, liviandad, sin dependencias pesadas |
+| 2026-08-22 | Plazo estimado: 3 semanas desde arranque | Incluye sesión fotográfica propia + desarrollo + revisiones |
+| 2026-08-22 | Dominio: cliente puede comprar en NIC.ar con DNI sin monotributo | NIC.ar no exige actividad fiscal vigente, solo validación de identidad |
 
-## Checklist de la reunión (hoy 15hs)
+## Checklist de la reunión (realizada 22/08/2026) ✅
 
-**Antes de la reunión:**
-- [ ] Tener el prototipo abierto y listo para compartir pantalla
-- [ ] Tener a mano las respuestas del cuestionario (ya las tenés)
-- [ ] Tener papel y birome para tomar notas
-- [ ] Mentalidad: asesor, no vendedor
-
-**Durante la reunión:**
-- [ ] Mostrar la maqueta como "visión", no producto terminado
-- [ ] Definir alcance: qué secciones incluye, qué no
-- [ ] Definir fotos: producción propia (¿incluido en base o adicional?)
-- [ ] Definir logo: rediseño propio (¿incluido o adicional?)
-- [ ] Definir mantenimiento: abono mensual, qué incluye
-- [ ] NO hablar de números específicos
-- [ ] Tomar notas de TODO lo que dicen
-
-**Al cerrar la reunión:**
-- [ ] Resumir acuerdos verbales
-- [ ] Confirmar próximo paso: "les armo la propuesta formal por escrito"
-- [ ] No presionar por respuesta inmediata
-
-**Después de la reunión:**
-- [ ] Pasar notas a limpio
-- [ ] Armar propuesta formal con números
-- [ ] Enviar por WhatsApp/mail
+- [x] Prototipo mostrado y validado por el cliente
+- [x] Alcance definido (web + SEO + WhatsApp + mantenimiento + fotos propias)
+- [x] Fotos: producción propia aceptada
+- [x] Logo: a definir en propuesta
+- [x] Mantenimiento: abono mensual acordado conceptualmente
+- [x] NO se hablaron números específicos (solo rango $350-500k)
+- [x] Próximo paso confirmado: propuesta formal por escrito
+- [x] Dominio: cliente puede comprar en NIC.ar con DNI sin monotributo
+- [x] Portugués: segunda etapa o adicional (a definir)
